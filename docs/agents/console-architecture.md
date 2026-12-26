@@ -1,6 +1,6 @@
 # 控制台架构与调研结论
 
-本文件是控制台相关工作的实现参考；领域词汇以 [`CONTEXT.md`](../../CONTEXT.md) 为准。内容按 2026-09-14 的本地源码和依赖版本核验，原版源码为解包/反编译结果，行号可能随来源更新变化。
+本文件是控制台相关工作的实现参考；领域词汇以 [`CONTEXT.md`](../../CONTEXT.md) 为准。内容按 2026-09-14 的本地源码和依赖版本核验，原版源码为解包/反编译结果，行号可能随来源更新变化；其中 `Blasphemous.NewbieEltonLibs` 的依赖版本随后更新为 `0.4.0`。
 
 ## 1. 证据范围与优先级
 
@@ -25,7 +25,7 @@ BepInEx Main.Start
 
 - [`Main.cs`](../../Blasphemous.CheatConsoleExtended/Main.cs)：BepInEx 入口和 mod 实例持有者。
 - [`CheatConsoleExtended.cs`](../../Blasphemous.CheatConsoleExtended/CheatConsoleExtended.cs)：`BlasMod` 外壳，目前没有生命周期覆写。
-- [`Blasphemous.CheatConsoleExtended.csproj`](../../Blasphemous.CheatConsoleExtended/Blasphemous.CheatConsoleExtended.csproj)：依赖 `Blasphemous.CheatConsole 1.1.0`、`Blasphemous.GameLibs 4.0.67`、`Blasphemous.ModdingAPI 3.0.1` 和 `Blasphemous.NewbieEltonLibs 0.3.0`。
+- [`Blasphemous.CheatConsoleExtended.csproj`](../../Blasphemous.CheatConsoleExtended/Blasphemous.CheatConsoleExtended.csproj)：依赖 `Blasphemous.CheatConsole 1.1.0`、`Blasphemous.GameLibs 4.0.67`、`Blasphemous.ModdingAPI 3.0.1` 和 `Blasphemous.NewbieEltonLibs 0.4.0`。
 
 当前工程的编译依赖是 Modding API `3.0.1`，而 `Main` 的 BepInEx 依赖声明下限仍是 `3.0.0`；这是版本下限与编译版本的观察项，本轮不擅自修改。
 
