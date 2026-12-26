@@ -21,7 +21,7 @@
     <!-- Single source of truth for the prerequisite dependency version.
          Used both by PackageReference (compile) and the packaging target (data/ dll copy),
          so the shipped dll always matches the compiled dependency. -->
-    <NewbieEltonLibsVersion>0.3.0</NewbieEltonLibsVersion>
+    <NewbieEltonLibsVersion>0.4.0</NewbieEltonLibsVersion>
   </PropertyGroup>
 
   <ItemGroup>
